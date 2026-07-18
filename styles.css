@@ -1,0 +1,130 @@
+:root {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #111;
+  background: #0f0f0f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f0f0f 0%, #161616 100%);
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.chat-panel {
+  width: min(600px, 100%);
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 32px;
+  border: 1px solid #e6dfd6;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.brand-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 64px;
+  max-width: 100%;
+  min-width: 64px;
+  object-fit: contain;
+}
+
+.brand-subtitle {
+  margin: 0;
+  color: #b8975a;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.82rem;
+}
+
+.chat-panel h1 {
+  margin: 0.3rem 0 0;
+  font-size: clamp(1.9rem, 2.4vw, 2.6rem);
+  line-height: 1.05;
+  color: #111;
+}
+
+.chat-window {
+  min-height: 340px;
+  padding: 1.4rem;
+  background: #f5f0ea;
+  border-radius: 24px;
+  border: 1px solid #e7dfd4;
+  overflow-y: auto;
+  margin-bottom: 1.25rem;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.9rem;
+}
+
+.chat-form input,
+.chat-form button {
+  padding: 1rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid #d2c6b7;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.chat-form input {
+  background: #fff;
+  color: #111;
+}
+
+.chat-form input::placeholder {
+  color: #8a8277;
+}
+
+.chat-form button {
+  cursor: pointer;
+  background: #111;
+  color: #fff;
+  border-color: #111;
+  transition: background 0.2s ease;
+}
+
+.chat-form button:hover {
+  background: #2e2e2e;
+}
+
+.message {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+}
+
+.user-message {
+  text-align: right;
+  background: rgba(17, 17, 17, 0.05);
+}
+
+.assistant-message {
+  text-align: left;
+  background: rgba(184, 149, 90, 0.12);
+}
+
+.error-message {
+  color: #b00020;
+}
